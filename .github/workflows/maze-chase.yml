@@ -1,0 +1,30 @@
+name: Maze-Chase
+
+on:
+  schedule: # 03:30 Cambodia time (UTC+7) == 20:30 UTC, after the 3D chart
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-maze-chase
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate
+        run: python3 .github/maze-chase/generate.py maze-chase
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add maze-chase
+          if git commit -m "update maze chase"; then
+            git pull --rebase
+            git push
+          fi

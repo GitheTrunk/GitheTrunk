@@ -33,7 +33,7 @@
 
 ---
 
-## 📊 Most Used Languages
+## 💙 Favorite Technologies
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=vue" width="60" />
@@ -47,17 +47,43 @@
 
 ## 📈 GitHub Stats
 
+<p align="center">Live profile signals, language mix, and activity trends from my repositories.</p>
+
 <p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GitheTrunk&theme=github_dark" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GitheTrunk&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff" />
+<img src="https://github-readme-stats.vercel.app/api?username=GitheTrunk&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=24292f&ring_color=0969da" alt="GitHub stats" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GitheTrunk&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitheTrunk&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=24292f" alt="Most used languages" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GitheTrunk&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&stroke=58a6ff&dates=58a6ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff" />
+<img src="https://streak-stats.demolab.com?user=GitheTrunk&hide_border=true&background=00000000&ring=0969da&fire=0969da&stroke=0969da&dates=0969da&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f" alt="GitHub streak" />
+</picture>
 </p>
 
 ## 🚀 GitHub Contribution
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GitheTrunk&bg_color=000000&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+<!-- <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GitheTrunk&bg_color=000000&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribution%20Graph" width="100%" /> -->
 </p>
 <p align="center">
 <img src="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/profile-3d-contrib/profile-blue.svg" width="100%" />
+</p>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/maze-chase/maze-dark.svg" />
+<img src="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/maze-chase/maze-light.svg" alt="A robot collects my GitHub contributions in a maze while four bugs chase it" width="100%" />
+</picture>
 </p>
 
 ---
