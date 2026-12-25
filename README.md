@@ -65,8 +65,8 @@
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GitheTrunk&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&stroke=58a6ff&dates=58a6ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff" />
-<img src="https://streak-stats.demolab.com?user=GitheTrunk&hide_border=true&background=00000000&ring=0969da&fire=0969da&stroke=0969da&dates=0969da&currStreakNum=24292f&sideNums=24292f&currStreakLabel=24292f&sideLabels=24292f" alt="GitHub streak" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/streak/streak-dark.svg" />
+<img src="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/streak/streak-light.svg" alt="GitHub streak" />
 </picture>
 </p>
 

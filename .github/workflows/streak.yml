@@ -1,0 +1,30 @@
+name: Streak-Card
+
+on:
+  schedule: # 04:00 Cambodia time (UTC+7) == 21:00 UTC, after the maze chase
+    - cron: "0 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-streak-card
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate
+        run: python3 .github/streak/generate.py streak
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add streak
+          if git commit -m "update streak card"; then
+            git pull --rebase
+            git push
+          fi
