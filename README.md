@@ -39,7 +39,6 @@
 <img src="https://skillicons.dev/icons?i=vue" width="60" />
 <img src="https://skillicons.dev/icons?i=ts" width="60" />
 <img src="https://skillicons.dev/icons?i=nestjs" width="60" />
-<img src="https://skillicons.dev/icons?i=dart" width="60" />
 <img src="https://skillicons.dev/icons?i=react" width="60" />
 </p>
 
@@ -51,15 +50,15 @@
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GitheTrunk&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=58a6ff" />
-<img src="https://github-readme-stats.vercel.app/api?username=GitheTrunk&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=24292f&ring_color=0969da" alt="GitHub stats" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/stats/stats-dark.svg" />
+<img src="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/stats/stats-light.svg" alt="GitHub stats" />
 </picture>
 </p>
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GitheTrunk&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GitheTrunk&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=24292f" alt="Most used languages" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/stats/languages-dark.svg" />
+<img src="https://raw.githubusercontent.com/GitheTrunk/GitheTrunk/main/stats/languages-light.svg" alt="Most used languages" />
 </picture>
 </p>
 

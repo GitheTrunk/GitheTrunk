@@ -1,0 +1,30 @@
+name: Stats-Cards
+
+on:
+  schedule: # 04:30 Cambodia time (UTC+7) == 21:30 UTC, after the streak card
+    - cron: "30 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-stats-cards
+    steps:
+      - uses: actions/checkout@v5
+      - name: Generate
+        run: python3 .github/stats/generate.py stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add stats
+          if git commit -m "update stats cards"; then
+            git pull --rebase
+            git push
+          fi
